@@ -27,21 +27,13 @@ PhD Researcher | Machine Learning | Gamma-Ray Astrophysics
 
 ## 👨‍💻 About Me
 
-I'm a PhD student in **Computer Science and Engineering** at the **University of Bologna, Italy**, working in collaboration with **INAF-OAS Bologna**. My research brings together artificial intelligence, machine learning, and gamma-ray astrophysics.
-
-I work on NASA's **Compton Spectrometer and Imager (COSI)** mission, focusing on the detection and localization of gamma-ray bursts (GRBs) using simulated observations. I'm particularly interested in how machine learning and statistical methods can help distinguish astrophysical signals from instrumental background.
-
-Originally from Pakistan, my academic journey has taken me through Türkiye, South Korea, Italy, and Germany, giving me the opportunity to learn from different research environments and collaborate with scientists across disciplines.
+I'm a PhD student in **Computer Science and Engineering** at the **University of Bologna, Italy**, working in collaboration with **INAF-OAS Bologna**. My research brings together artificial intelligence, machine learning, and gamma-ray astrophysics. I work on NASA's **Compton Spectrometer and Imager (COSI)** mission, focusing on the detection and localization of gamma-ray bursts (GRBs) using simulated observations. I'm particularly interested in how machine learning and statistical methods can help distinguish astrophysical signals from instrumental background. Originally from Pakistan, my academic journey has taken me through Türkiye, South Korea, Italy, and Germany, giving me the opportunity to learn from different research environments and collaborate with scientists across disciplines.
 
 ---
 
 ## 🛰️ My Research
 
-My doctoral research focuses on understanding and modeling the background of Compton telescopes to improve the detection of transient astrophysical events.
-
-I work with simulated COSI Data Challenge 4 (DC4) data, developing **Angular Resolution Measure (ARM)** event selection methods and investigating time-dependent background prediction using **Poisson regression and Gaussian mixture regression**.
-
-I also study spatial background variations, field-of-view anisotropy, and HEALPix-based sky maps to better understand background fluctuations and their impact on GRB detection and localization.
+My doctoral research focuses on understanding and modeling the background of Compton telescopes to improve the detection of transient astrophysical events. I work with simulated COSI Data Challenge 4 (DC4) data, developing **Angular Resolution Measure (ARM)** event selection methods and investigating time-dependent background prediction using **Poisson regression and Gaussian mixture regression**. I also study spatial background variations, field-of-view anisotropy, and HEALPix-based sky maps to better understand background fluctuations and their impact on GRB detection and localization.
 
 ### 🔬 Research Interests
 
